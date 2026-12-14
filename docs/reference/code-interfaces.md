@@ -1,22 +1,24 @@
 # 代码接口速查
 
+按模块查找正式代码接口。接口名、用途与位置将在代码和仓库结构确认后填写。
+
 ## 架构与数据
 
 | 接口名 | 用途 | 位置 |
 | --- | --- | --- |
-| 待核实 | 待补充 | `[FINAL_REPOSITORY_PATH_PENDING]` |
+| 待最终代码确认 | 待补充 | `[FINAL_REPOSITORY_PATH_PENDING]` |
 
 ## 问答流程
 
 | 接口名 | 用途 | 位置 |
 | --- | --- | --- |
-| 待核实 | 待补充 | `[FINAL_REPOSITORY_PATH_PENDING]` |
+| 待最终代码确认 | 待补充 | `[FINAL_REPOSITORY_PATH_PENDING]` |
 
 ## 运维与集成
 
 | 接口名 | 用途 | 位置 |
 | --- | --- | --- |
-| 待核实 | 待补充 | `[FINAL_REPOSITORY_PATH_PENDING]` |
+| 待最终代码确认 | 待补充 | `[FINAL_REPOSITORY_PATH_PENDING]` |
 
 ## 核实范围
 
