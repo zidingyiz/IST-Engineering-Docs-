@@ -39,6 +39,7 @@ const development: DefaultTheme.SidebarItem[] = [
       { text: '已知问题', link: '/development/known-issues.html' },
       { text: '改进路线图', link: '/development/roadmap.html' },
       { text: '仓库与版本管理', link: '/development/repository.html' },
+      { text: '文档维护与交接', link: '/development/documentation-maintenance.html' },
     ],
   },
   {
@@ -58,13 +59,14 @@ const overview: DefaultTheme.SidebarItem[] = [
     items: [
       { text: '项目总览', link: '/overview/' },
       { text: '最终交接清单', link: '/handover-checklist.html' },
+      { text: '文档维护与交接', link: '/development/documentation-maintenance.html' },
     ],
   },
 ]
 
 export default defineConfig({
   lang: 'zh-CN',
-  base: '/',
+  base: process.env.DOCS_BASE || '/',
   title: 'IST Engineering Documentation',
   description: 'IST 工程技术文档 · System Architecture, Development & Operations',
   markdown: { codeCopyButtonTitle: '复制代码' },
